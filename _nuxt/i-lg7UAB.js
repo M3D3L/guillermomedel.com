@@ -1,0 +1,1 @@
+import{h as e}from"./btGVgdtw.js";import{t}from"./CAjEytrw.js";var n=e({useDebugStore:()=>r}),r=t(`debug`,{state:()=>({queries:[]}),actions:{addQuery(e,t){this.queries.push({query:e,result:t})},removeQueryAt(e){e>=0&&e<this.queries.length&&this.queries.splice(e,1)},clearQueries(){this.queries=[]}},persist:!0});export{r as n,n as t};
